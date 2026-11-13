@@ -185,3 +185,7 @@ A larger version could also ask whether the NBA market systematically pays more 
 **Michael Shepherd**
 
 Personal Data Science Project
+
+## License
+
+Code is released under the [MIT License](LICENSE). Data from outside sources keeps its original terms.
