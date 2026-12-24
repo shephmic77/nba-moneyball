@@ -2,6 +2,8 @@
 
 A personal NBA analytics project exploring whether player performance statistics can be used to estimate salary and identify potentially undervalued players.
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=moneyball)
+
 ## Project Question
 
 Can NBA player production be translated into an estimated market salary, and can the gap between predicted and actual salary reveal potential bargains?
